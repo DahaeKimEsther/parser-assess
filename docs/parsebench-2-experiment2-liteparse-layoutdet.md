@@ -1,4 +1,6 @@
-# LiteParse × ParseBench-2 (layout)
+# 실험 2: LiteParse × ParseBench-2 layout (`layoutdet`)
+
+> 실험 1의 추론 결과를 `layoutdet`으로 다시 채점한 것이다.
 
 LiteParse의 특성과 ParseBench-2 layout 평가에서 확인한 내용이다. 목적은 **문서의 어느 위치에 무엇이 있는지** 파악하는 능력을 보는 것이다. 확정한 결정은 `decisions.md`에 따로 적으며, 이 문서의 해석과 후보 작업은 결정이 아니다.
 

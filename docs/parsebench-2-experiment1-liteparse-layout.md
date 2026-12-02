@@ -1,5 +1,5 @@
 # 실험 1: LiteParse로 ParseBench-2 layout 평가
-> 기준 지표는 이후 `layoutdet`으로 바뀌었다. `decisions.md`와 `liteparse-parsebench2.md`를 본다.
+> 기준 지표는 이후 `layoutdet`으로 바뀌었다. `decisions.md`와 `parsebench-2-experiment2-liteparse-layoutdet.md`를 본다.
 
 ParseBench-2의 데이터셋 사실과 실행 방법은 `docs/parsebench-2.md`에 있다. 이 문서는 한 번 돌린 결과만 적는다.
 
