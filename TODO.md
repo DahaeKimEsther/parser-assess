@@ -6,22 +6,23 @@
 
 최신 세션이 위. 작성 규칙은 CLAUDE.md의 "TODO.md 작성 규칙" 참고.
 
+- `0a63f638-04a0-4da3-a101-4d6410d39f57`: LiteParse를 ParseBench-2 layout에서 `layoutdet`으로 평가하고 결과를 `docs/liteparse-parsebench2.md`에 정리함.
 - `8d75de71-031f-439e-a007-40e27a194e84`: TODO.md 작성 규칙을 짧게 유지하는 방향으로 고치고 TODO.md를 줄임.
-- `5aee983f-c3bc-4c1e-b9f4-ee34d08906c9`: 저장소를 파서 평가 전용 `parser-assess`로 좁힘. 결정 배경은 `docs/decisions.md` 참고.
 
 ## 현재 상태
 
 - 남은 기능은 PDF 복잡도(`complexity.py`), LiteParse 엔진(`_liteparse.py`), `parser-assess complexity <PDF|폴더>`다. `uv sync --extra liteparse` 설치 후 24 passed(실측).
 - **실제 문서로는 검증하지 않았다.** 확인한 PDF는 최소 PDF와 합성 PDF뿐이다.
 - 평가 방식: ParseBench-2 문서를 우리 복잡도 점수로 쉬운 순서대로 정렬해 LiteParse 공식 점수와 함께 본다. 공식 파이프라인과 채점기를 그대로 쓴다(자체 채점기 없음).
-- ParseBench-2는 layout 서브셋(535페이지)만 `data/parsebench-2/`에 받았고, 공식 채점기로 한 번 돌렸다(`layout_grounding_pass_rate` 0.4809, `easy` 0.50 > `medium` 0.41 > `hard` 0.36). 받는 법과 주의는 `docs/parsebench-2.md`, 이 실험의 결과(클래스별 점수 포함)는 `docs/parsebench-2-experiment1-liteparse-layout.md`에 있다.
+- ParseBench-2는 layout 서브셋(535페이지)만 `data/parsebench-2/`에 받았고 LiteParse를 `layoutdet`으로 평가했다. 받는 법은 `docs/parsebench-2.md`, 결과는 `docs/liteparse-parsebench2.md`에 있다.
 
 ## 다음 목표
 
 LiteParse가 **어떤 구조 요소까지 쓸 만한지**, 쉬운 문서부터 어려운 문서 순서로 확인한다.
 
 - [ ] **T0(최우선)**: ParseBench-2 데이터를 직접 살펴본다
-- [ ] T1: `layout_grounding_score.py`를 읽어 `group`, `L`, `A`의 뜻을 확인하고, 실험 1의 클래스별 점수로 어떤 구성요소까지 쓸 만한지 정리한다
+- [ ] 실행 시간이 빠른 파서 중에 파서 결정기(어떤 파서를 쓸지) 또는 단독 파서로 쓸 만한 것이 있는지 찾아본다
+- [ ] T1: `docs/liteparse-parsebench2.md`의 `layoutdet` 결과로 어떤 구성요소까지 쓸 만한지 정리한다
 - [ ] T2: `src/parser_assess/cli.py`에 점수 결합 하위 명령 추가. 복잡도 점수 오름차순 정렬, 공식 점수 결합, 결과 폴더가 없거나 형식을 모르면 종료 코드 2, 점수 없는 문서 수 표시
 - [ ] T3: `tests/test_assess_cli.py`
 - [ ] T5(낮은 우선순위): 결과로 복잡도 점수식 보정(`complexity.py` 상단의 가중치/임계값)
@@ -38,7 +39,7 @@ LiteParse가 **어떤 구조 요소까지 쓸 만한지**, 쉬운 문서부터 �
 
 ## 열린 질문
 
-- layout 한 페이지 시험에서 LiteParse에 `paragraph` 블록이 없고 본문이 표 셀 하나로 합쳐졌다(`docs/parsebench-2-experiment1-liteparse-layout.md`). 다른 페이지에서도 그런가, 점수에 얼마나 반영되는가
+- `text_items`의 줄·단어 판정을 어떻게 할 것인가(`docs/liteparse-parsebench2.md`의 쟁점)
 - v2에 한국어 문서가 있는가(독일어, 일본어, 중국어 파일 이름은 보이나 한국어는 확인하지 못했다)
 - 한 페이지짜리 문서에서 sparse-text 오탐이 복잡도 정렬을 왜곡하는가
 - 사내 문서가 PDF 위주인가, hwp/Word도 섞여 있는가(LiteParse는 hwp 미지원)

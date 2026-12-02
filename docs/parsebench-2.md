@@ -3,6 +3,7 @@
 ParseBench-2를 받고 쓸 때 알아둘 것. 확인한 날짜는 2026-11-25이고, 실측과 추정을 구분해 적는다. 실험 결과는 이 문서가 아니라 `parsebench-2-experiment<번호>-*.md`에 따로 적는다.
 
 - 실험 1: LiteParse, layout 535페이지(0.4809) → `parsebench-2-experiment1-liteparse-layout.md`
+- 이후 평가(기준 지표 `layoutdet`) → `liteparse-parsebench2.md`
 
 ## 주소
 
