@@ -38,3 +38,13 @@
 - **결정**: LiteParse는 `ocr_enabled=False`로 고정해 쓴다. 스캔 PDF는 본문이 비고 `empty: true`가 붙는 것으로 신호를 삼는다.
 - **이유**: 공식 벤치마크 점수(`liteparse_markdown`)가 OCR을 끈 상태로 측정되어 같은 조건이어야 비교된다. 한국어 traineddata와 첫 사용 시 자동 다운로드 동작도 확인하지 못했다.
 - **하지 않기로 한 것**: OCR 버전 평가. 한국어 OCR 동작을 확인한 뒤 평가 대상 파서를 늘릴 때 다룬다.
+
+### 2026-11-27 layout 평가는 layoutdet의 여러 지표를 사용한다
+- **결정**: 위치, 종류, 요소 통과 비율과 종류별 precision/recall 등 parse-bench `layoutdet` 지표를 함께 본다. 채점 입력은 정답 복사본에서 `line`·`word` 규칙과 `grade: none` 영역을 뺀 것을 쓰고, 결과에 이 조건을 밝힌다. 다른 파서에도 같은 조건을 적용한다.
+- **이유**: 목적이 문서의 어느 위치에 무엇이 있는지 파악하는 것인데, `layout_grounding_pass_rate`는 요소 종류를 판정하지 않는다. `layoutdet`은 위 두 가지를 스스로 거르지 않는다.
+- **하지 않기로 한 것**: `layout_grounding_pass_rate`를 기준 지표로 쓰는 것. 채점기는 공식 그대로 쓰며 원본 정답은 바꾸지 않는다. `text_items`의 줄·단어 판정은 미정이다(`liteparse-parsebench2.md`의 쟁점).
+
+### 2026-11-27 LiteParse는 단독 파서로 쓰기 어렵다
+- **결정**: 영역의 위치와 종류를 파악하는 용도에서 LiteParse(OCR 끔)를 단독 파서로 쓰지 않는다.
+- **이유**: ParseBench-2 layout 531페이지에서 위치 통과 44.4%, 종류까지 통과 36.7%였다. 머리글·바닥글 종류를 출력하지 않고, `Table` 예측의 precision이 12.6%였으며, 28페이지는 블록이 없었다. 자세한 값과 조건은 `liteparse-parsebench2.md`에 있다.
+- **하지 않기로 한 것**: 이 결과를 "모든 용도에 못 쓴다"로 넓히는 것. 글자 추출 보조 용도는 평가하지 않았고, 다른 파서와의 비교도 아직 없다.

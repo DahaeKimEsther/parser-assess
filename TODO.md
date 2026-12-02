@@ -6,8 +6,8 @@
 
 최신 세션이 위. 작성 규칙은 CLAUDE.md의 "TODO.md 작성 규칙" 참고.
 
+- `0a63f638-04a0-4da3-a101-4d6410d39f57`: LiteParse를 ParseBench-2 layout에서 `layoutdet`으로 평가하고 결과를 `docs/liteparse-parsebench2.md`에 정리함.
 - `8d75de71-031f-439e-a007-40e27a194e84`: TODO.md 작성 규칙을 짧게 유지하는 방향으로 고치고 TODO.md를 줄임.
-- `5aee983f-c3bc-4c1e-b9f4-ee34d08906c9`: 저장소를 파서 평가 전용 `parser-assess`로 좁힘. 결정 배경은 `docs/decisions.md` 참고.
 
 ## 현재 상태
 
@@ -21,6 +21,7 @@
 LiteParse가 **어떤 구조 요소까지 쓸 만한지**, 쉬운 문서부터 어려운 문서 순서로 확인한다.
 
 - [ ] **T0(최우선)**: ParseBench-2 데이터를 직접 살펴본다
+- [ ] 실행 시간이 빠른 파서 중에 파서 결정기(어떤 파서를 쓸지) 또는 단독 파서로 쓸 만한 것이 있는지 찾아본다
 - [ ] T1: v2를 `--test`로 실행해 결과 폴더 형식, 문서 id 키, 공식 파이프라인의 LiteParse 버전(우리는 2.19.0), `--test`가 v2에서도 작은 부분만 받는지를 기록한다
 - [ ] T2: `src/parser_assess/cli.py`에 점수 결합 하위 명령 추가. 복잡도 점수 오름차순 정렬, 공식 점수 결합, 결과 폴더가 없거나 형식을 모르면 종료 코드 2, 점수 없는 문서 수 표시
 - [ ] T3: `tests/test_assess_cli.py`
