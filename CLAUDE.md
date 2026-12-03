@@ -61,6 +61,7 @@ uv만 설치되어 있으면 된다. (이 환경에서는 conda의 `uv` 환경�
 ```powershell
 uv sync                                  # .venv 생성과 의존성 설치 (pyproject.toml, uv.lock 기준)
 uv run pytest                            # 테스트
+uv run ruff check                        # lint (.py 수정 시 hook이 --fix를 자동 적용)
 uv sync --extra liteparse                # (선택) PDF 파서 LiteParse 설치
 uv run parser-assess complexity <PDF|폴더>  # PDF 구조 복잡도를 단순한 순서로 출력 (LiteParse 필요)
 uv tool install "parse-bench[liteparse]"   # 공식 평가 도구 parse-bench 설치 (프로젝트 밖 전역)
@@ -84,6 +85,7 @@ parser-assess/
 ├── data/                        # 평가용 데이터와 결과 (git 제외)
 └── .claude/
     ├── settings.json            # 프로젝트 설정 (공유)
+    ├── hooks/ruff_fix.py        # .py 수정 뒤 ruff check --fix
     └── settings.local.json      # 개인 설정 (git 제외)
 ```
 

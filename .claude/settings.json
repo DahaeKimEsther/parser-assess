@@ -2,5 +2,18 @@
   "plansDirectory": ".claude/plans",
   "worktree": {
     "baseRef": "head"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/ruff_fix.py\""
+          }
+        ]
+      }
+    ]
   }
 }
