@@ -5,7 +5,7 @@
 ## 읽는 법
 
 - **비용**: ParseBench 저장소 `leaderboard-v2.csv`의 `Cost_Per_Page`를 1,000페이지당 달러로 환산했다. 단위(센트/페이지)는 README 표기를 따랐고, 산정 방식은 공개 설명을 찾지 못했다. [^1]
-- **점수**: 리더보드 PDF의 Overall.
+- **점수**: ParseBench 저장소 `leaderboard-v2.csv`(커밋 `c19eac99`, 2026-12-02 재채점)의 Overall을 소수 첫째 자리로 반올림했다.
 - `미표기`는 모델 카드에 설명이 없다는 뜻이고, `미확인`은 카드나 자료를 확인하지 못했다는 뜻이다.
 - 라이선스 가운데 MiniCPM-OCR, HunyuanOCR, jina, LightOnOCR-3, Nemotron은 원문 파일로 대조했다. 나머지는 보조 에이전트가 모델 카드를 읽은 값이다.
 - 자체 호스팅 모델은 CSV에 비용이 없다. 라이선스가 무료여도 장비 비용은 든다.
@@ -14,73 +14,73 @@
 
 | 모델 | 점수 | $/1,000페이지 |
 |---|---|---|
-| LlamaParse (Agentic Plus) | 91.0 | 28.13 |
-| Claude Opus 5.5 | 87.1 | 64.92 |
-| LlamaParse (Agentic) | 87.0 | 12.50 |
-| Reducto (r-1) | 86.3 | 10.00 |
-| LlamaParse (Cost Effective) | 85.5 | 3.75 |
-| Gemini 4 argon (low) | 85.3 | 26.83 |
-| Reducto | 84.9 | 30.01 |
-| Extend (Parse 2) | 84.2 | 25.01 |
-| Datalab (Accurate) | 84.1 | 10.00 |
-| Pulse (Ultra 2) | 84.1 | 15.00 |
-| Datalab (Balanced) | 83.8 | 4.00 |
-| Extend (Parse Light) | 82.5 | 6.25 |
-| GPT-6.2 sol (medium) | 82.1 | 24.68 |
-| Gemini 4 neon (low) | 81.7 | 62.04 |
-| Datalab (Fast) | 81.1 | 4.00 |
-| GPT-6.2 sol (low) | 79.2 | 22.89 |
-| GPT-5.6 terra (low) | 78.3 | 31.16 |
-| Databricks AI Parse | 77.8 | 4.38 |
-| Gemini 3 Flash (minimal) | 77.7 | 8.85 |
-| Gemini 3.7 Flash (low) | 76.7 | 8.45 |
-| Gemini 3.8 Flash (low) | 76.7 | 8.48 |
-| Gemini 3.5 Flash | 75.8 | 49.67 |
-| Gemini 3.6 Flash | 75.8 | 41.59 |
-| Muse Ember 1.0 (low) | 75.7 | 1.60 |
-| GPT-6.1 terra (low) | 75.4 | 11.55 |
-| Claude Sonnet 5.5 | 75.1 | 31.30 |
-| GPT-6 luna (low) | 74.6 | 1.27 |
-| Mistral OCR 4.1 (annotation) | 74.0 | 5.00 |
-| Reducto (r-1-mini) | 72.6 | 1.00 |
-| LandingAI | 72.2 | 30.01 |
-| Claude Haiku 5.5 | 71.3 | 1.55 |
-| Extend (Parse) | 70.3 | 25.01 |
-| GPT-5.6 luna (low) | 70.2 | 2.96 |
-| Mistral OCR 4.1 | 69.3 | 4.00 |
-| Reducto (non-agentic) | 67.3 | 22.48 |
-| Azure Document Intelligence (layout) | 66.8 | 10.00 |
-| Gemini 3.1 Flash-Lite | 63.6 | 3.89 |
-| Gemini 3.5 Flash-Lite | 62.2 | 7.17 |
+| LlamaParse (Agentic Plus) | 91.3 | 28.13 |
+| Claude Opus 5.5 | 87.6 | 64.92 |
+| LlamaParse (Agentic) | 87.3 | 12.50 |
+| Reducto (r-1) | 86.7 | 10.00 |
+| LlamaParse (Cost Effective) | 85.8 | 3.75 |
+| Gemini 4 argon (low) | 85.7 | 26.83 |
+| Reducto | 85.2 | 30.01 |
+| Datalab (Accurate) | 84.5 | 10.00 |
+| Extend (Parse 2) | 84.4 | 25.01 |
+| Pulse (Ultra 2) | 84.4 | 15.00 |
+| Datalab (Balanced) | 84.3 | 4.00 |
+| Extend (Parse Light) | 82.8 | 6.25 |
+| GPT-6.2 sol (medium) | 82.6 | 24.68 |
+| Gemini 4 neon (low) | 82.1 | 62.04 |
+| Datalab (Fast) | 81.5 | 4.00 |
+| GPT-6.2 sol (low) | 79.6 | 22.89 |
+| GPT-5.6 terra (low) | 78.7 | 31.16 |
+| Databricks AI Parse | 78.1 | 4.38 |
+| Gemini 3 Flash (minimal) | 78.1 | 8.85 |
+| Gemini 3.7 Flash (low) | 77.1 | 8.45 |
+| Gemini 3.8 Flash (low) | 77.1 | 8.48 |
+| Gemini 3.5 Flash | 76.2 | 49.67 |
+| Gemini 3.6 Flash | 76.2 | 41.59 |
+| Muse Ember 1.0 (low) | 76.1 | 1.60 |
+| GPT-6.1 terra (low) | 75.8 | 11.55 |
+| Claude Sonnet 5.5 | 75.5 | 31.30 |
+| GPT-6 luna (low) | 75.0 | 1.27 |
+| Mistral OCR 4.1 (annotation) | 74.3 | 5.00 |
+| Reducto (r-1-mini) | 73.0 | 1.00 |
+| LandingAI | 72.5 | 30.01 |
+| Claude Haiku 5.5 | 71.7 | 1.55 |
+| GPT-5.6 luna (low) | 70.6 | 2.96 |
+| Extend (Parse) | 70.6 | 25.01 |
+| Mistral OCR 4.1 | 69.6 | 4.00 |
+| Reducto (non-agentic) | 67.6 | 22.48 |
+| Azure Document Intelligence (layout) | 67.2 | 10.00 |
+| Gemini 3.1 Flash-Lite | 64.1 | 3.89 |
+| Gemini 3.5 Flash-Lite | 62.6 | 7.17 |
 
-Tencent Hy4 Flash (high)(72.3, 1.49)는 API로 평가됐고, 가중치도 Tencent Hy License 1.0으로 공개됐다고 한다(제3자 자료).
+Tencent Hy4 Flash (high)(72.7, 1.49)는 API로 평가됐고, 가중치도 Tencent Hy License 1.0으로 공개됐다고 한다(제3자 자료).
 
 ## 2. 가중치 공개 모델
 
 | 모델 | 점수 | 가중치 라이선스 | 상업 이용 | CPU / GPU |
 |---|---|---|---|---|
-| OCRia-1 | 85.2 | 자체(OpenRAIL-M 기반) | 매출·투자 $2M 미만 무료, 경쟁 파싱 제품은 별도 | 미표기 (레이아웃 박스는 GPU) |
-| KDL-Frontier-Parser-nano-v2 | 80.1 | AGPL-3.0 | 카피레프트 조건 | 미표기 (vLLM 예시) |
-| Chandra 2 | 78.9 | 수정 OpenRAIL-M (코드 Apache-2.0) | $2M 미만 무료, 경쟁 서비스 불가 | 미표기 |
-| Infinity-Parser2 Pro | 78.5 | Apache-2.0 | 가능 | 미표기 (예시는 GPU 2장) |
-| LightOnOCR-3 4B | 78.4 | Apache-2.0 | 가능 | 미확인 |
-| LightOnOCR-3 0.8B | 77.2 | Apache-2.0 | 가능 | 미확인 |
-| MinerU2.5-Pro | 76.9 | 미확인 | 미확인 | 미확인 |
-| Infinity-Parser2 Flash | 75.7 | Apache-2.0 | 가능 | 미표기 |
-| Qwen3.8 27B (Thinking 포함 2행) | 74.5 / 62.6 | Apache-2.0 | 가능 | 미표기 |
-| Nemotron Parse 3.5 | 74.3 | OpenMDW-1.1 | 가능(모델 카드) | NVIDIA GPU (배치 1에서 메모리 약 4~5 GiB) |
-| PaddleOCR-VL 1.6 | 71.5 | Apache-2.0 | 가능 | CPU 폴백 코드 있음(속도 미표기) |
-| MiniCPM-OCR-1.0 | 71.1 | Apache-2.0 | 가능 | 미확인 |
-| surya-ocr-2 | 69.0 | 수정 OpenRAIL-M (코드 Apache-2.0) | $5M 미만 무료 | **CPU 가능**(llama.cpp), GPU(vLLM) |
-| HunyuanOCR | 68.1 | Tencent Hunyuan Community [^3] | **한국·EU·영국은 라이선스 적용 지역에서 제외** | 미확인 |
-| TeleOCR | 65.8 | Apache-2.0 | 가능 | 미표기 |
-| Unlimited-OCR-2 | 65.6 | MIT | 가능 | 미표기 (A800에서 시험) |
-| dots.mocr | 64.1 | MIT | 가능 | 미표기 (vLLM 예시) |
-| LiteParse + OCRia-nano-1 | 59.3 | LiteParse Apache-2.0, nano는 자체 라이선스 | nano는 $2M 미만 무료, 경쟁 제품은 별도 | **CPU** |
-| Falcon-OCR | 57.8 | Apache-2.0 | 가능 | 미표기 |
-| jina-ocr-v1 | 48.6 | CC-BY-NC-4.0 | **비상업** | 미확인 |
-| Qwen3.5-4B | 42.9 | Apache-2.0 | 가능 | 미표기 |
-| gemma-4-E4B-it | 42.7 | Apache-2.0 | 가능 | 미표기 |
+| OCRia-1 | 85.6 | 자체(OpenRAIL-M 기반) | 매출·투자 $2M 미만 무료, 경쟁 파싱 제품은 별도 | 미표기 (레이아웃 박스는 GPU) |
+| KDL-Frontier-Parser-nano-v2 | 80.5 | AGPL-3.0 | 카피레프트 조건 | 미표기 (vLLM 예시) |
+| Chandra 2 | 79.3 | 수정 OpenRAIL-M (코드 Apache-2.0) | $2M 미만 무료, 경쟁 서비스 불가 | 미표기 |
+| Infinity-Parser2 Pro | 78.8 | Apache-2.0 | 가능 | 미표기 (예시는 GPU 2장) |
+| LightOnOCR-3 4B | 78.8 | Apache-2.0 | 가능 | 미확인 |
+| LightOnOCR-3 0.8B | 77.6 | Apache-2.0 | 가능 | 미확인 |
+| MinerU2.5-Pro | 77.2 | 미확인 | 미확인 | 미확인 |
+| Infinity-Parser2 Flash | 76.0 | Apache-2.0 | 가능 | 미표기 |
+| Qwen3.8 27B (Thinking 포함 2행) | 74.8 / 62.8 | Apache-2.0 | 가능 | 미표기 |
+| Nemotron Parse 3.5 | 74.7 | OpenMDW-1.1 | 가능(모델 카드) | NVIDIA GPU (배치 1에서 메모리 약 4~5 GiB) |
+| PaddleOCR-VL 1.6 | 71.8 | Apache-2.0 | 가능 | CPU 폴백 코드 있음(속도 미표기) |
+| MiniCPM-OCR-1.0 | 71.5 | Apache-2.0 | 가능 | 미확인 |
+| surya-ocr-2 | 69.4 | 수정 OpenRAIL-M (코드 Apache-2.0) | $5M 미만 무료 | **CPU 가능**(llama.cpp), GPU(vLLM) |
+| HunyuanOCR | 68.4 | Tencent Hunyuan Community [^3] | **한국·EU·영국은 라이선스 적용 지역에서 제외** | 미확인 |
+| TeleOCR | 66.2 | Apache-2.0 | 가능 | 미표기 |
+| Unlimited-OCR-2 | 65.9 | MIT | 가능 | 미표기 (A800에서 시험) |
+| dots.mocr | 64.4 | MIT | 가능 | 미표기 (vLLM 예시) |
+| LiteParse + OCRia-nano-1 | 59.7 | LiteParse Apache-2.0, nano는 자체 라이선스 | nano는 $2M 미만 무료, 경쟁 제품은 별도 | **CPU** |
+| Falcon-OCR | 58.2 | Apache-2.0 | 가능 | 미표기 |
+| jina-ocr-v1 | 49.1 | CC-BY-NC-4.0 | **비상업** | 미확인 |
+| Qwen3.5-4B | 43.1 | Apache-2.0 | 가능 | 미표기 |
+| gemma-4-E4B-it | 43.0 | Apache-2.0 | 가능 | 미표기 |
 
 ## 3. 처리 시간
 
@@ -114,6 +114,55 @@ Tencent Hy4 Flash (high)(72.3, 1.49)는 API로 평가됐고, 가중치도 Tencen
 | TeleOCR | 0.141 pages/s | 위와 같음 | 위와 같음 |
 | Chandra 2 | 0.068 pages/s | 위와 같음 | 위와 같음 |
 
+## 4. 시간·점수 가중 순위 (호스팅 API)
+
+시간점수=(최대시간−시간)/(최대시간−최소시간)×100, 점수점수=(점수−최저점수)/(최고점수−최저점수)×100, 최종점수=시간점수×0.7+점수점수×0.3으로 계산했다. 각 정규화의 범위는 아래 표 대상 집합이다. 처리 시간은 headings 100페이지 공개 기록으로, 대기 시간이 포함될 수 있다. 발급처 링크는 직접 접속 여부를 확인하지 않았다.
+
+| 순위 | 모델 | 중앙값(초) | ParseBench-2 점수 | 최종 점수 | API key 발급처 |
+|---:|---|---:|---:|---:|---|
+| 1 | Reducto (r-1) | 1.7 | 86.7 | 92.3 | [studio.reducto.ai/api-keys](https://studio.reducto.ai/api-keys) |
+| 2 | Reducto | 2.4 | 85.2 | 88.3 | [studio.reducto.ai/api-keys](https://studio.reducto.ai/api-keys) |
+| 3 | LlamaParse (Agentic) | 3.5 | 87.3 | 86.5 | [cloud.llamaindex.ai](https://cloud.llamaindex.ai) |
+| 4 | Extend (Parse Light) | 4.0 | 82.8 | 80.0 | [Extend Developers](https://dashboard.extend.ai/developers) |
+| 5 | Mistral OCR 4.1 | 0.9 | 69.6 | 77.3 | [Mistral API keys](https://console.mistral.ai/api-keys) |
+| 6 | Datalab (Balanced) | 5.4 | 84.3 | 76.6 | [datalab.to/app/keys](https://datalab.to/app/keys) |
+| 7 | Mistral OCR 4.1 (annotation) | 2.6 | 74.3 | 76.2 | [Mistral API keys](https://console.mistral.ai/api-keys) |
+| 8 | Reducto (r-1-mini) | 2.3 | 73.0 | 75.9 | [studio.reducto.ai/api-keys](https://studio.reducto.ai/api-keys) |
+| 9 | Datalab (Accurate) | 5.7 | 84.5 | 75.7 | [datalab.to/app/keys](https://datalab.to/app/keys) |
+| 10 | Datalab (Fast) | 4.9 | 81.5 | 75.5 | [datalab.to/app/keys](https://datalab.to/app/keys) |
+| 11 | LlamaParse (Cost Effective) | 6.5 | 85.8 | 74.3 | [cloud.llamaindex.ai](https://cloud.llamaindex.ai) |
+| 12 | Databricks AI Parse | 4.8 | 78.1 | 72.3 | [Databricks 워크스페이스 토큰](https://docs.databricks.com/aws/en/dev-tools/auth/pat) |
+| 13 | Muse Ember 1.0 (low) | 5.0 | 76.1 | 69.5 | [Meta Model API](https://dev.meta.ai) |
+| 14 | Gemini 3 Flash (minimal) | 5.7 | 78.1 | 69.1 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 15 | Claude Haiku 5.5 | 5.2 | 71.7 | 64.2 | [Anthropic API keys](https://platform.claude.com/settings/keys) |
+| 16 | Gemini 3.1 Flash-Lite | 3.4 | 64.1 | 62.6 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 17 | Gemini 3.5 Flash-Lite | 3.4 | 62.6 | 61.1 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 18 | Azure Document Intelligence (layout) | 4.8 | 67.2 | 60.9 | [Azure Portal](https://portal.azure.com) |
+| 19 | Gemini 3.8 Flash (low) | 8.0 | 77.1 | 59.8 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 20 | Extend (Parse) | 6.1 | 70.6 | 59.8 | [Extend Developers](https://dashboard.extend.ai/developers) |
+| 21 | Extend (Parse 2) | 10.8 | 84.4 | 57.4 | [Extend Developers](https://dashboard.extend.ai/developers) |
+| 22 | Gemini 3.7 Flash (low) | 8.7 | 77.1 | 57.3 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 23 | GPT-5.6 terra (low) | 9.5 | 78.7 | 56.1 | [OpenAI API keys](https://platform.openai.com/api-keys) |
+| 24 | Claude Sonnet 5.5 | 8.7 | 75.5 | 55.6 | [Anthropic API keys](https://platform.claude.com/settings/keys) |
+| 25 | LandingAI | 8.3 | 72.5 | 53.9 | 미확인 |
+| 26 | Claude Opus 5.5 | 14.1 | 87.6 | 49.0 | [Anthropic API keys](https://platform.claude.com/settings/keys) |
+| 27 | GPT-6 luna (low) | 10.8 | 75.0 | 47.6 | [OpenAI API keys](https://platform.openai.com/api-keys) |
+| 28 | LlamaParse (Agentic Plus) | 15.6 | 91.3 | 47.5 | [cloud.llamaindex.ai](https://cloud.llamaindex.ai) |
+| 29 | Gemini 4 argon (low) | 14.5 | 85.7 | 45.6 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 30 | GPT-5.6 luna (low) | 11.2 | 70.6 | 41.6 | [OpenAI API keys](https://platform.openai.com/api-keys) |
+| 31 | GPT-6.2 sol (medium) | 15.1 | 82.6 | 40.2 | [OpenAI API keys](https://platform.openai.com/api-keys) |
+| 32 | GPT-6.2 sol (low) | 14.3 | 79.6 | 39.9 | [OpenAI API keys](https://platform.openai.com/api-keys) |
+| 33 | GPT-6.1 terra (low) | 13.7 | 75.8 | 38.1 | [OpenAI API keys](https://platform.openai.com/api-keys) |
+| 34 | Gemini 3.6 Flash | 14.9 | 76.2 | 34.2 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 35 | Gemini 3.5 Flash | 16.0 | 76.2 | 30.3 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 36 | Gemini 4 neon (low) | 19.5 | 82.1 | 24.0 | [AI Studio](https://aistudio.google.com/app/apikey) |
+| 37 | Pulse (Ultra 2) | 20.5 | 84.4 | 22.8 | [platform.runpulse.com](https://platform.runpulse.com) |
+
+점수에 대응하지 않는 `reducto_agentic` 및 별도 파이프라인 `reducto_nonagentic_change_tracking`은 공개 시간 기록과 점수표 항목의 짝을 확인할 수 없어 순위에서 제외했다. 시간표의 `reducto`는 파이프라인 문서상 기본 Reducto이며, `reducto_r1` 및 `reducto_r1_mini`는 각각 r-1 및 r-1-mini다.
+
+파이프라인 이름과 논문상 모델명은 [ParseBench 공개 파이프라인 목록](https://github.com/run-llama/ParseBench/blob/main/docs/pipelines.md)과 [ParseBench 저장소](https://github.com/run-llama/ParseBench)의 정의를 대조했고, 시간값은 [ParseBench-2-results 데이터셋](https://huggingface.co/datasets/llamaindex/ParseBench-2-results)의 공개 기록을 따랐다.
+
+
 ## 출처
 
 - 비용: https://raw.githubusercontent.com/run-llama/ParseBench/refs/heads/main/leaderboard-v2.csv
@@ -123,6 +172,6 @@ Tencent Hy4 Flash (high)(72.3, 1.49)는 API로 평가됐고, 가중치도 Tencen
 - 처리 시간: https://huggingface.co/datasets/llamaindex/ParseBench-2-results
 - 공개 처리량: https://arxiv.org/abs/2611.00092 (OCRia-1), https://docs.nvidia.com/nim/ingestion/parse/latest/performance.html (Nemotron), https://github.com/datalab-to/surya (surya 2), https://jina.ai/news/jina-ocr-v1-faster-document-parsing-on-low-budget-gpus (jina), https://www.llamaindex.ai/ocria/ocria-nano-1-report.pdf (OCRia-nano-1), https://github.com/OpenBMB/MiniCPM-OCR/blob/main/docs/minicpm_ocr_1dot0_en.md (MiniCPM-OCR와 비교 측정)
 
-[^1]: 2026-12-02에 CSV 원본과 대조해 점수와 비용이 일치함을 확인했다.
+[^1]: 2026-12-03에 커밋 `c19eac99`의 CSV와 점수, 비용을 맞췄다.
 [^2]: 서비스별 온프레미스 제공 여부는 조사하지 않았다.
 [^3]: LICENSE 원문이 EU, 영국, 한국에는 적용되지 않으며 그 밖의 지역으로 사용을 제한한다고 적고 있다. 평가에 쓰인 버전(1.5)에 같은 조건이 적용되는지는 따로 확인하지 않았다.
